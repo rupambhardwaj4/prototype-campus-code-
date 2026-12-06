@@ -1,3 +1,8 @@
+```text
+prototype-campus-code- / repository
+$ cat README.md
+```
+
 # 🎓 CampusCode – Integrated College Coding Platform
 
 CampusCode is a modern, responsive frontend prototype for an integrated college portal designed to help students, faculty, and administrators collaborate, compete, and track coding progress.
